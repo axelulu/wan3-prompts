@@ -1,0 +1,92 @@
+{
+  "model": "Wan 3.0",
+  "source": "https://wan3.app/wan-3-prompts",
+  "updated": "2026-12-22",
+  "license": "CC-BY-4.0",
+  "groups": [
+    {
+      "title": "Dialogue and lip-sync",
+      "items": [
+        {
+          "title": "Diner confession",
+          "prompt": "Two friends at a diner counter at 2 a.m. The woman in a yellow raincoat says “I quit today.” The man laughs and says “Finally.” Close-up, warm neon light, cups clinking, rain outside."
+        },
+        {
+          "title": "Weather report",
+          "prompt": "A TV weather presenter in a blue suit points at a storm map and says “Bring an umbrella tomorrow.” Studio lighting, medium shot, a soft music bed."
+        },
+        {
+          "title": "Rooftop call",
+          "prompt": "A teenager on a rooftop at dusk holds a phone and says “I can see the whole city from here.” Wind, distant traffic, slow push-in."
+        },
+        {
+          "title": "Product pitch",
+          "prompt": "A smiling founder holds a matte black water bottle and says “It keeps ice for two days.” Clean studio, shallow depth of field, upbeat acoustic music."
+        }
+      ]
+    },
+    {
+      "title": "Sound-led scenes",
+      "items": [
+        {
+          "title": "Street violinist",
+          "prompt": "A street musician plays violin in light rain at night, neon reflections on wet stone. The music, footsteps and rain are audible. Slow dolly-in."
+        },
+        {
+          "title": "Blacksmith",
+          "prompt": "A blacksmith hammers a glowing blade, sparks flying, each strike ringing out, bellows breathing. Low angle, firelight."
+        },
+        {
+          "title": "Forest morning",
+          "prompt": "Sunlight through pine trees, birdsong, a stream over stones, a deer lifts its head. Static wide shot, soft mist."
+        },
+        {
+          "title": "Night market",
+          "prompt": "A crowded night market: sizzling grills, vendors calling out, scooter horns. Handheld tracking shot past food stalls, steam and lanterns."
+        }
+      ]
+    },
+    {
+      "title": "Multi-shot scenes (15–30 seconds)",
+      "items": [
+        {
+          "title": "Morning routine",
+          "prompt": "Shot 1 (0–5 s): an alarm rings in a small apartment and a hand switches it off. Shot 2 (5–10 s): she opens the curtains and city sounds come in. Shot 3 (10–15 s): she pours coffee at the window. Gentle handheld camera."
+        },
+        {
+          "title": "Lighthouse storm",
+          "prompt": "Shot 1 (0–5 s): wide shot of storm waves hitting the rocks below a lighthouse. Shot 2 (5–10 s): the camera pushes toward the lit window. Shot 3 (10–15 s): inside, a keeper writes in a logbook by lamplight. Thunder, wind, a scratching pen."
+        },
+        {
+          "title": "Skate line",
+          "prompt": "Shot 1 (0–5 s): a skateboarder glides through an empty plaza at sunset. Shot 2 (5–10 s): a kickflip over a bench, the landing clap. Shot 3 (10–15 s): she rolls away toward the camera. Wheels on concrete, tracking shot."
+        },
+        {
+          "title": "Kitchen short film",
+          "prompt": "Shot 1 (0–6 s): a grandmother kneads dough, flour in the air. Shot 2 (6–12 s): a child says “Can I help?” and she laughs. Shot 3 (12–18 s): both press cookie cutters. Shot 4 (18–24 s): the oven door opens to golden cookies. Soft piano, warm light."
+        }
+      ]
+    },
+    {
+      "title": "Image to video and vertical",
+      "items": [
+        {
+          "title": "Portrait comes alive",
+          "prompt": "Starting from the uploaded portrait: she blinks, turns her head toward the window and smiles, a breeze moves her hair, slow push-in, quiet room tone."
+        },
+        {
+          "title": "Product turntable",
+          "prompt": "Starting from the uploaded product photo: the camera orbits slowly around it, a soft rim light sweeps across, a subtle electronic hum."
+        },
+        {
+          "title": "Matcha pour (9:16)",
+          "prompt": "Vertical close-up of hands whisking matcha and pouring it over ice, soft morning light, the whisk and the ice audible."
+        },
+        {
+          "title": "Dog catch (9:16)",
+          "prompt": "Vertical slow-motion shot of a golden retriever leaping to catch a ball on a beach, waves and a happy bark."
+        }
+      ]
+    }
+  ]
+}
